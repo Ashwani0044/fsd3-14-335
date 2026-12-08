@@ -1,6 +1,9 @@
 import React from 'react'
 
 import BookList from './components/BookList'
+import Counter from './components/Counter'
+
+import { useState } from 'react';
 
 // function Hello() {
 //   return (
@@ -48,16 +51,13 @@ import BookList from './components/BookList'
 // export default App
 
 const App = () => {
-  let counter = 1;
+  const [counter, setCounter] = useState(0);
   return (
     <div>
       {/* <BookList />   */}
-      <button onClick = { () => {
-        counter++;
-        console.log(counter);
-      }}>
-        Click me
-      </button>
+      {/* <button onClick={()=>setCounter(counter + 1)}>counter: {counter}</button> */}
+
+      <Counter />
     </div>
   )
 }
