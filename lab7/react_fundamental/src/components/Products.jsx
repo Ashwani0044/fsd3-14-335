@@ -29,6 +29,7 @@ const Products = () => {
       {products.map(product => (
         <div key={product.id}>
           <h3>{product.title}</h3>
+          <image src={product.thumbnail} alt={product.title} />
           <p>{product.description}</p>
           <p>{product.brand}</p>
           <p>${product.price.toFixed(2)}</p>
