@@ -48,9 +48,16 @@ import BookList from './components/BookList'
 // export default App
 
 const App = () => {
+  let counter = 1;
   return (
     <div>
-      <BookList />  
+      {/* <BookList />   */}
+      <button onClick = { () => {
+        counter++;
+        console.log(counter);
+      }}>
+        Click me
+      </button>
     </div>
   )
 }
