@@ -2,6 +2,7 @@ import React from 'react'
 
 import BookList from './components/BookList'
 import Counter from './components/Counter'
+import Products from './components/Products'
 
 import { useState } from 'react';
 
@@ -58,6 +59,7 @@ const App = () => {
       {/* <button onClick={()=>setCounter(counter + 1)}>counter: {counter}</button> */}
 
       <Counter />
+      <Products />
     </div>
   )
 }
